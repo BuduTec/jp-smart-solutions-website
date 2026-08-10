@@ -1,0 +1,7 @@
+import { services } from "../../lib/data";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
+export const metadata = { title:"Engineering Services in Port Harcourt & Nigeria", description:"Power system design, analysis, protection, engineering project development, procurement and technical services by JP Smart Solutions Ltd." };
+export default function Services() {
+ return <main><section className="section bg-jplight"><div className="container-jp"><div className="eyebrow">Engineering Services</div><h1 className="mt-3 text-4xl font-black md:text-5xl">Power systems and industrial engineering support.</h1><p className="mt-5 max-w-3xl text-lg leading-8 text-jpmuted">JP Smart Solutions Ltd provides engineering services for industrial and commercial power systems, project development, procurement and technical maintenance.</p></div></section><section className="section"><div className="container-jp grid-auto">{services.map(s=><article className="card p-7" key={s.slug}><h2 className="text-2xl font-black">{s.title}</h2><p className="mt-3 text-jpmuted leading-7">{s.summary}</p><ul className="mt-5 grid gap-2 text-sm">{s.bullets.map(b=><li key={b}>✓ {b}</li>)}</ul><Link href={`/services/${s.slug}`} className="mt-6 btn btn-dark">Service details <ArrowRight size={16}/></Link></article>)}</div></section></main>
+}

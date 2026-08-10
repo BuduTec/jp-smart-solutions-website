@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #fff;
+  color: #101828;
+  font-family: Arial, Helvetica, sans-serif;
+}
+* { box-sizing: border-box; }
+::selection { background: #0b63ce; color: white; }
+
+.container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10; }
+.eyebrow { @apply text-xs font-bold uppercase tracking-[0.18em] text-electric; }
+.section-title { @apply mt-3 max-w-3xl text-3xl font-black tracking-tight text-navy sm:text-4xl; }
+.section-copy { @apply mt-4 max-w-2xl text-base leading-7 text-muted; }
+.btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-full bg-electric px-6 py-3 text-sm font-bold text-white shadow-lg shadow-blue-900/10 transition hover:-translate-y-0.5 hover:bg-blue-700; }
+.btn-secondary { @apply inline-flex items-center justify-center gap-2 rounded-full border border-line bg-white px-6 py-3 text-sm font-bold text-navy transition hover:-translate-y-0.5 hover:border-electric hover:text-electric; }
+.grid-pattern {
+  background-image: linear-gradient(rgba(11,99,206,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(11,99,206,.06) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+.noise { background-image: radial-gradient(rgba(255,255,255,.13) 1px, transparent 1px); background-size: 8px 8px; }
