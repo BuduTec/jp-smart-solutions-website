@@ -8,6 +8,7 @@ export const site = {
   blog: "https://blog.jpsmartsolutions.com",
   facebook: "https://www.facebook.com/JPSmartSolutionsLtd",
   youtube: "https://youtube.com/@jpsmartsolutionsltd",
+  linkedin: "https://www.linkedin.com/company/jp-smart-solutions-ltd",
   phone: "+234 906 737 4854",
   phone2: "+234 908 270 1033",
   whatsapp: "2349067374854",

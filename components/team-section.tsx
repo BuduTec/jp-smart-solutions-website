@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ChevronDown, Facebook, GraduationCap, MapPin } from "lucide-react";
+import { ChevronDown, GraduationCap, Linkedin, MapPin } from "lucide-react";
 import { teamMembers } from "../lib/projects";
 
 export function TeamSection() {
@@ -81,7 +81,7 @@ export function TeamSection() {
                   rel="noopener noreferrer"
                   className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-jpblue"
                 >
-                  <Facebook size={16} /> Connect with {member.name.split(" ")[0]} on Facebook
+                  <Linkedin size={16} /> Connect with {member.name.split(" ")[0]} on LinkedIn
                 </a>
               </div>
             )}

@@ -232,7 +232,7 @@ export const teamMembers: TeamMember[] = [
     education: "Rivers State University",
     location: "Port Harcourt, Rivers State",
     photo: img("team-jesse-ekwe.jpg"),
-    profileUrl: "https://facebook.com/profile.php?id=100009400480286",
+    profileUrl: "https://www.linkedin.com/in/jesse-ekwe",
     expertise: [
       "Power System Design",
       "Power System Analysis",

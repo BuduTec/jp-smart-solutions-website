@@ -36,6 +36,8 @@ export function SiteFooter() {
               <a className="text-white underline" href={site.facebook} target="_blank" rel="noopener noreferrer">Facebook</a>
               {" | "}
               <a className="text-white underline" href={site.youtube} target="_blank" rel="noopener noreferrer">YouTube</a>
+              {" | "}
+              <a className="text-white underline" href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
             </span>
           </div>
         </div>
