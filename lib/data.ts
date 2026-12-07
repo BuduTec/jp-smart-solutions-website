@@ -1,11 +1,17 @@
 export const site = {
   name: "JP Smart Solutions Ltd",
   domain: "https://jpsmartsolutions.com",
+  academy: "https://academy.jpsmartsolutions.com",
+  logo: "https://wloxgtyqwktyksgqiitu.supabase.co/storage/v1/object/public/site-assets/jp-logo.png",
+  favicon: "https://wloxgtyqwktyksgqiitu.supabase.co/storage/v1/object/public/site-assets/jp-favicon.png",
   knowledgeHub: "https://blog.jpsmartsolutions.com",
   blog: "https://blog.jpsmartsolutions.com",
+  facebook: "https://www.facebook.com/JPSmartSolutionsLtd",
+  youtube: "https://youtube.com/@jpsmartsolutionsltd",
   phone: "+234 906 737 4854",
+  phone2: "+234 908 270 1033",
   whatsapp: "2349067374854",
-  email: "",
+  email: "jpsmartsolutions.ltd@gmail.com",
   address: "Rumuruji Street, Rumuodara, Port Harcourt, Rivers State, Nigeria",
   hours: "Monday to Friday, 8:00 AM to 5:00 PM",
   areas: [
@@ -87,121 +93,13 @@ export const services = [
   },
 ];
 
-const selar =
-  "https://selar.com/m/jesse-ekwe1?currency=UGX";
-
-export const courses = [
-  {
-    slug: "power-system-optimization-etap",
-    title: "Power System Optimization Using ETAP Software",
-    category: "ETAP & Power Systems",
-    duration: "10 Days",
-    mode: "Online",
-    price: "UGX 1,434,672.44",
-    image:
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=85",
-    selar,
-  },
-  {
-    slug: "etap-training",
-    title: "ETAP Training",
-    category: "ETAP",
-    duration: "Online",
-    mode: "Online",
-    price: "UGX 1,260,550.07",
-    image:
-      "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=85",
-    selar,
-  },
-  {
-    slug: "power-system-analysis",
-    title: "Training on Power System Analysis",
-    category: "Power Systems",
-    duration: "Online",
-    mode: "Online",
-    price: "UGX 782,410.39",
-    image:
-      "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1200&q=85",
-    selar,
-  },
-  {
-    slug: "etap-sld-modelling",
-    title: "ETAP SLD Modelling",
-    category: "ETAP",
-    duration: "Online",
-    mode: "Online",
-    price: "UGX 1,086,681.09",
-    image:
-      "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1200&q=85",
-    selar,
-  },
-  {
-    slug: "power-system-design",
-    title: "Training on Power System Design",
-    category: "Power Systems",
-    duration: "Online",
-    mode: "Online",
-    price: "UGX 463,650.50",
-    image:
-      "https://images.unsplash.com/photo-1509391366360-26959784a2767?auto=format&fit=crop&w=1200&q=85",
-    selar,
-  },
-  {
-    slug: "power-system-protection",
-    title: "Training on Power System Protection",
-    category: "Protection",
-    duration: "Online",
-    mode: "Online",
-    price: "UGX 869,344.88",
-    image:
-      "https://images.unsplash.com/photo-1530497610245-94d3c16cda28?auto=format&fit=crop&w=1200&q=85",
-    selar,
-  },
-  {
-    slug: "advanced-power-system-protection",
-    title: "Advanced Training on Power System Protection",
-    category: "Protection",
-    duration: "Advanced",
-    mode: "Online",
-    price: "UGX 956,279.36",
-    image:
-      "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1200&q=85",
-    selar,
-  },
-  {
-    slug: "solar-pv-system-design",
-    title: "Advanced Training on Solar PV System Design",
-    category: "Solar PV",
-    duration: "Intensive",
-    mode: "Online",
-    price: "UGX 434,672.44",
-    image:
-      "https://images.unsplash.com/photo-1509391366360-28959784a2767?auto=format&fit=crop&w=1200&q=85",
-    selar,
-  },
-  {
-    slug: "solar-pv-systems",
-    title: "Training on Solar PV Systems Design",
-    category: "Solar PV",
-    duration: "Online",
-    mode: "Online",
-    price: "UGX 463,650.60",
-    image:
-      "https://images.unsplash.com/photo-1497435334941-8c899ee9e8e97?auto=format&fit=crop&w=1200&q=85",
-    selar,
-  },
-  {
-    slug: "advanced-power-system-analysis",
-    title: "Advanced Training on Power System Analysis",
-    category: "Power Systems",
-    duration: "Advanced",
-    mode: "Online",
-    price: "UGX 434,672.44",
-    image:
-      "https://images.unsplash.com/photo-1531058020387-3be344556be67?auto=format&fit=crop&w=1200&q=85",
-    selar,
-  },
-];
+export const sale = {
+  name: "Green Friday December Sale",
+  headline: "Green Friday December Sale",
+  offer: "Get 50% OFF all recorded video courses.",
+  schedule: "Every Friday in December.",
+  terms: "Discount is valid only on Fridays in December.",
+};
 
 export function whatsappMessage(course?: string) {
   const text = course

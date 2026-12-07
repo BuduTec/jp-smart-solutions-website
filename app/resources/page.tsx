@@ -1,22 +1,52 @@
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-
-const posts = [
-  ["Load Flow Analysis", "Why a power-system model is only as useful as the assumptions behind it."],
-  ["Power System Protection", "Understanding relay coordination, protection zones and practical settings."],
-  ["ETAP Training", "What engineers should actually learn before relying on ETAP study results."],
-  ["Solar PV Design", "The engineering decisions behind sizing, inverter selection and system modelling."]
-];
+import { site } from "../../lib/data";
 
 export const metadata = { title: "Engineering Resources" };
 
 export default function Resources() {
   return (
-    <section className="container-x py-20">
-      <div className="eyebrow">Engineering Resources</div><h1 className="mt-4 max-w-4xl text-5xl font-black tracking-tight text-navy sm:text-6xl">Technical content designed to earn attention before asking for the sale.</h1><p className="mt-6 max-w-2xl text-lg leading-8 text-muted">A future SEO content hub for power-system engineering, ETAP, protection, instrumentation and technical training.</p>
-      <div className="mt-12 grid gap-5 md:grid-cols-2">
-        {posts.map(([title, desc]) => <article key={title} className="rounded-3xl border border-line p-7 shadow-card"><div className="text-xs font-black uppercase tracking-widest text-electric">Engineering insight</div><h2 className="mt-3 text-2xl font-black text-navy">{title}</h2><p className="mt-3 leading-7 text-muted">{desc}</p><Link href="/contact" className="mt-6 inline-flex items-center gap-2 text-sm font-black text-electric">Discuss this topic <ArrowRight size={16}/></Link></article>)}
-      </div>
-    </section>
+    <main>
+      <section className="section bg-jplight">
+        <div className="container-jp">
+          <div className="eyebrow">Engineering Resources</div>
+          <h1 className="mt-4 max-w-4xl text-4xl font-black md:text-5xl">
+            Technical content designed to earn attention before asking for the sale.
+          </h1>
+          <p className="mt-6 max-w-2xl text-lg leading-8 text-jpmuted">
+            Our engineering articles live on the JP Smart Solutions Knowledge
+            Hub — power-system engineering, ETAP, protection, instrumentation
+            and technical training, written for engineers who do the work.
+          </p>
+          <div className="mt-8">
+            <a href={site.blog} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+              Visit the Knowledge Hub
+            </a>
+          </div>
+        </div>
+      </section>
+      <section className="section">
+        <div className="container-jp max-w-4xl">
+          <h2 className="text-2xl font-black">What the Knowledge Hub covers</h2>
+          <div className="mt-6 grid gap-4 md:grid-cols-2">
+            {[
+              "Load flow analysis — why a power-system model is only as useful as the assumptions behind it.",
+              "Power system protection — relay coordination, protection zones and practical settings.",
+              "ETAP training — what engineers should actually learn before relying on ETAP study results.",
+              "Solar PV design — the engineering decisions behind sizing, inverter selection and system modelling.",
+            ].map((item) => (
+              <div className="card p-6" key={item}>
+                {item}
+              </div>
+            ))}
+          </div>
+          <p className="mt-8 text-sm leading-7 text-jpmuted">
+            Read the articles on the Knowledge Hub at{" "}
+            <a href={site.blog} target="_blank" rel="noopener noreferrer" className="font-bold text-jpblue">
+              blog.jpsmartsolutions.com
+            </a>
+            .
+          </p>
+        </div>
+      </section>
+    </main>
   );
 }

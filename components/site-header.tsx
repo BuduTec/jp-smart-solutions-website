@@ -5,10 +5,12 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur">
       <div className="container-jp flex h-16 items-center justify-between gap-4">
-        <Link href="/" className="font-black tracking-tight text-lg">JP <span className="text-jpblue">SMART SOLUTIONS</span></Link>
+        <Link href="/" className="flex items-center">
+          <img src={site.logo} alt="JP Smart Solutions Ltd" className="h-10 w-auto" />
+        </Link>
         <nav className="hidden md:flex items-center gap-6 text-sm font-semibold">
           <Link href="/services">Engineering</Link>
-          <Link href="/academy">Academy</Link>
+          <a href={site.academy} target="_blank">Academy</a>
           <a href={site.blog} target="_blank">Knowledge Hub</a>
           <Link href="/about">About</Link>
           <Link href="/contact">Contact</Link>
