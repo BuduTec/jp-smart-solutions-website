@@ -72,11 +72,11 @@ export interface TestimonialAchievement {
 
 export const achievements: TestimonialAchievement[] = [
   {
-    value: "2",
-    label: "Papers presented at ICEPT 2026",
+    value: "5 days",
+    label: "Training for NIEEE student & graduate members at ICEPT 2026",
     detail:
-      "“Power System Protection and Coordination: A Case Study of a Cement Plant” and “Reliability Assessment of Power Systems Using ETAP Software” — Port Harcourt, 14–16 Oct 2026.",
-    icon: "award",
+      "JP delivered a 5-day training for student and graduate members of the Nigerian Institute of Electrical and Electronic Engineers (NIEEE) at ICEPT 2026 — Port Harcourt, 14–16 Oct 2026.",
+    icon: "training",
     postUrl:
       "https://www.facebook.com/JPSmartSolutionsLtd/posts/pfbid0NmG5dQBCCGfDSb3wf23UCtSkeLtzv9crNK3UyAdhkU6e8Md8SEzKbkRoRFwnejiHl",
   },

@@ -56,7 +56,7 @@ export function TeamSection() {
               aria-expanded={expanded}
               className="flex w-full items-center justify-between border-t border-slate-100 px-6 py-4 text-sm font-bold text-jpdark transition hover:bg-jplight md:px-8"
             >
-              {expanded ? "Hide areas of expertise" : "See areas of expertise"}
+              {expanded ? "Hide details" : "See more about Jesse"}
               <ChevronDown
                 size={17}
                 className={`text-jpblue transition-transform ${expanded ? "rotate-180" : ""}`}
@@ -65,7 +65,11 @@ export function TeamSection() {
 
             {expanded && (
               <div className="border-t border-slate-100 px-6 py-6 md:px-8">
-                <div className="flex flex-wrap gap-2">
+                <p className="text-sm leading-7 text-slate-700">{member.about}</p>
+                <h4 className="mt-6 text-sm font-black uppercase tracking-wide text-jpdark">
+                  Areas of expertise
+                </h4>
+                <div className="mt-3 flex flex-wrap gap-2">
                   {member.expertise.map((e) => (
                     <span
                       key={e}
@@ -75,6 +79,17 @@ export function TeamSection() {
                     </span>
                   ))}
                 </div>
+                <h4 className="mt-6 text-sm font-black uppercase tracking-wide text-jpdark">
+                  Experience
+                </h4>
+                <ul className="mt-3 grid gap-3">
+                  {member.experience.map((x) => (
+                    <li key={x.company} className="text-sm leading-6 text-slate-700">
+                      <span className="font-bold text-jpdark">{x.role}</span> — {x.company}
+                      <span className="block text-xs font-semibold text-jpmuted">{x.period}</span>
+                    </li>
+                  ))}
+                </ul>
                 <a
                   href={member.profileUrl}
                   target="_blank"
