@@ -6,6 +6,7 @@ import { CourseCard } from "../components/course-card";
 import { SaleBanner } from "../components/sale-banner";
 import { ProjectsSection } from "../components/projects-section";
 import { TeamSection } from "../components/team-section";
+import { TestimonialsSection } from "../components/testimonials-section";
 
 export default async function Home() {
   const courses = await getAcademyCourses();
@@ -79,6 +80,8 @@ export default async function Home() {
         <ProjectsSection />
 
         <TeamSection />
+
+        <TestimonialsSection />
 
         <section className="section">
           <div className="container-jp grid gap-8 md:grid-cols-3">

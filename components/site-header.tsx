@@ -11,6 +11,7 @@ export function SiteHeader() {
         <nav className="hidden md:flex items-center gap-6 text-sm font-semibold">
           <Link href="/services">Engineering</Link>
           <Link href="/projects">Projects</Link>
+          <Link href="/testimonials">Testimonials</Link>
           <a href={site.academy} target="_blank">Academy</a>
           <a href={site.blog} target="_blank">Knowledge Hub</a>
           <Link href="/about">About</Link>
