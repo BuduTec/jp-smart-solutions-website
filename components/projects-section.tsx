@@ -167,8 +167,17 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
 function ProjectCard({ project, onOpen }: { project: Project; onOpen: () => void }) {
   return (
     <article
-      className="card group flex cursor-pointer flex-col overflow-hidden transition hover:-translate-y-1 hover:shadow-soft"
+      className="card group flex cursor-pointer flex-col overflow-hidden transition hover:-translate-y-1 hover:shadow-soft focus:outline-none focus-visible:ring-2 focus-visible:ring-jpblue"
       onClick={onOpen}
+      tabIndex={0}
+      role="button"
+      aria-label={`View details: ${project.title}`}
+      onKeyDown={(e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          onOpen();
+        }
+      }}
     >
       <div className="relative">
         <img
