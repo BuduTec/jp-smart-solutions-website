@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, MapPin, Phone, GraduationCap, ShieldCheck, Factory } from "lucide-react";
-import { courses, services, site, whatsappMessage } from "../lib/data";
+import { services, site, whatsappMessage } from "../lib/data";
+import { getAcademyCourses } from "../lib/academy";
 import { CourseCard } from "../components/course-card";
+import { SaleBanner } from "../components/sale-banner";
 
-export default function Home() {
+export default async function Home() {
+  const courses = await getAcademyCourses();
   const featured = courses.slice(0, 6);
   const jsonLd = {
     "@context":"https://schema.org",
@@ -29,7 +32,7 @@ export default function Home() {
               <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-200">JP Smart Solutions Ltd delivers power system design, analysis, protection, technical services, project development and practical engineering training for industrial, commercial and professional applications.</p>
               <div className="mt-8 flex flex-wrap gap-3">
                 <Link href="/services" className="btn bg-white text-jpdark">Explore Engineering Services <ArrowRight size={17}/></Link>
-                <Link href="/academy" className="btn border border-white/30 bg-white/10 text-white">Explore Engineering Academy</Link>
+                <a href={site.academy} target="_blank" className="btn border border-white/30 bg-white/10 text-white">Explore Engineering Academy</a>
               </div>
               <div className="mt-8 flex flex-wrap gap-5 text-sm text-slate-200">
                 <span className="flex items-center gap-2"><MapPin size={16}/> Rumuodara, Port Harcourt</span>
@@ -46,6 +49,8 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <SaleBanner />
 
         <section className="section">
           <div className="container-jp">
@@ -65,7 +70,7 @@ export default function Home() {
               <div><div className="eyebrow">Engineering Academy</div><h2 className="mt-3 text-3xl font-black md:text-4xl">Learn the engineering skills employers actually use.</h2><p className="mt-3 max-w-2xl text-slate-600">Online training in ETAP, power systems, protection and solar PV design, built around practical engineering applications.</p></div>
               <Link href="/academy" className="btn btn-dark">View all trainings</Link>
             </div>
-            <div className="grid-auto mt-10">{featured.map(c => <CourseCard key={c.slug} course={c}/>)}</div>
+            <div className="grid-auto mt-10">{featured.length > 0 ? featured.map(c => <CourseCard key={c.slug} course={c}/>) : <p className="text-sm leading-7 text-slate-600">Courses are being prepared — new trainings appear here automatically as soon as they are added in the Academy.</p>}</div>
           </div>
         </section>
 

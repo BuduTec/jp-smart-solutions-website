@@ -1,7 +1,9 @@
 import { MetadataRoute } from "next";
-import { courses, services } from "../lib/data";
-export default function sitemap(): MetadataRoute.Sitemap {
+import { services } from "../lib/data";
+import { getAcademyCourses } from "../lib/academy";
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
  const base="https://jpsmartsolutions.com";
+ const courses = await getAcademyCourses();
  return [
   "", "/services", "/academy", "/about", "/contact",
   ...services.map(s=>`/services/${s.slug}`),
