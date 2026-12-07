@@ -15,6 +15,8 @@ export function SiteFooter() {
           <h3 className="font-bold">Explore</h3>
           <div className="mt-4 grid gap-3 text-sm text-slate-300">
             <Link href="/services">Engineering Services</Link>
+            <Link href="/projects">Projects</Link>
+            <Link href="/about">About &amp; Team</Link>
             <a href={site.academy} target="_blank">Engineering Academy</a>
             <a href={site.blog}>Knowledge Hub</a>
             <Link href="/locations/port-harcourt">Port Harcourt</Link>
