@@ -4,6 +4,8 @@ import { services, site, whatsappMessage } from "../lib/data";
 import { getAcademyCourses } from "../lib/academy";
 import { CourseCard } from "../components/course-card";
 import { SaleBanner } from "../components/sale-banner";
+import { ProjectsSection } from "../components/projects-section";
+import { TeamSection } from "../components/team-section";
 
 export default async function Home() {
   const courses = await getAcademyCourses();
@@ -73,6 +75,10 @@ export default async function Home() {
             <div className="grid-auto mt-10">{featured.length > 0 ? featured.map(c => <CourseCard key={c.slug} course={c}/>) : <p className="text-sm leading-7 text-slate-600">Courses are being prepared — new trainings appear here automatically as soon as they are added in the Academy.</p>}</div>
           </div>
         </section>
+
+        <ProjectsSection />
+
+        <TeamSection />
 
         <section className="section">
           <div className="container-jp grid gap-8 md:grid-cols-3">
