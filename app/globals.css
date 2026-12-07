@@ -19,3 +19,5 @@ a { text-decoration: none; }
 .btn-outline { border:1px solid #d6dfeb; color:#071525; background:#fff; }
 .eyebrow { color:#0B63CE; font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
 .hero-grid { background: radial-gradient(circle at 85% 20%, rgba(20,184,212,.20), transparent 35%), linear-gradient(135deg,#071525 0%,#0b2d55 55%,#0B63CE 100%); }
+
+@keyframes fade-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
