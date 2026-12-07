@@ -44,10 +44,9 @@ export default async function Home() {
             </div>
             <div className="rounded-3xl border border-white/15 bg-white/10 p-5 backdrop-blur">
               <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1200&q=85" alt="Electrical power infrastructure" className="h-[360px] w-full rounded-2xl object-cover"/>
-              <div className="grid grid-cols-3 gap-3 pt-4 text-center text-xs">
+              <div className="grid grid-cols-2 gap-3 pt-4 text-center text-xs">
                 <div><div className="text-2xl font-black">5+</div><div className="text-slate-300">Core areas</div></div>
                 <div><div className="text-2xl font-black">ETAP</div><div className="text-slate-300">Practical training</div></div>
-                <div><div className="text-2xl font-black">NG</div><div className="text-slate-300">Nigeria-based</div></div>
               </div>
             </div>
           </div>

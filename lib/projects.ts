@@ -1,7 +1,12 @@
-// Projects and team content — verified ONLY from the JP Smart Solutions Ltd
-// Facebook Page (https://www.facebook.com/JPSmartSolutionsLtd), read 7 Dec 2026.
-// Nothing here is invented: no testimonials (the Page has none), no client
-// names (the Page never gives them), no team members beyond the one verified.
+// Projects and team content — verified ONLY from JP Smart Solutions Ltd's own
+// channels, read 7 Dec 2026: the Facebook Page
+// (https://www.facebook.com/JPSmartSolutionsLtd) and the LinkedIn company page
+// (https://www.linkedin.com/company/jp-smart-solutions-ltd) and Jesse Ekwe's
+// LinkedIn profile (https://www.linkedin.com/in/jesse-ekwe), plus corrections
+// given by Jesse Ekwe himself on 7 Dec 2026 (ICEPT was a 5-day NIEEE training,
+// not paper presenting; corporate training was 5 days; his bio includes
+// Optimization). Nothing here is invented: no testimonials (none exist), no
+// client names (never given), no team members beyond the one verified.
 // Images are hosted on Supabase Storage (site-assets bucket, projects/ prefix).
 
 export const projectImageBase =
@@ -162,12 +167,12 @@ export const projects: Project[] = [
     category: "Conference",
     dateLabel: "14–16 Oct 2026 · Port Harcourt",
     summary:
-      "JP presented two papers at the International Conference on Engineering and Power Technology in Port Harcourt.",
+      "JP delivered a 5-day training for student and graduate members of the Nigerian Institute of Electrical and Electronic Engineers (NIEEE) at ICEPT 2026 in Port Harcourt.",
     description:
-      "JP Smart Solutions presented two papers at the International Conference on Engineering and Power Technology (ICEPT 2026) in Port Harcourt, 14–16 October 2026: “Power System Protection and Coordination: A Case Study of a Cement Plant” and “Reliability Assessment of Power Systems Using ETAP Software”.",
+      "At the International Conference on Engineering and Power Technology (ICEPT 2026) in Port Harcourt, 14–16 October 2026, JP delivered a 5-day training for student and graduate members of the Nigerian Institute of Electrical and Electronic Engineers (NIEEE).",
     stats: [
-      { label: "Papers presented", value: "2" },
-      { label: "Conference days", value: "3" },
+      { label: "Training days", value: "5" },
+      { label: "Audience", value: "NIEEE members" },
       { label: "Location", value: "Port Harcourt" },
     ],
     images: [img("icept-1.jpg"), img("icept-2.jpg")],
@@ -178,13 +183,13 @@ export const projects: Project[] = [
     slug: "corporate-training-protection-coordination",
     title: "Corporate Training — Power System Protection & Coordination",
     category: "Training",
-    dateLabel: "5–8 Oct 2026",
+    dateLabel: "October 2026",
     summary:
-      "A 4-day corporate training for a cement company: load flow, short-circuit, protection and arc flash, using ETAP — with participants working on a real cement plant power system.",
+      "A 5-day corporate training for a cement company: load flow, short-circuit, protection and arc flash, using ETAP — with participants working on a real cement plant power system.",
     description:
-      "A 4-day corporate training on Power System Protection & Coordination for a cement company, 5–8 October 2026, covering load flow, short-circuit, protection and coordination, and arc flash using ETAP. Participants worked on a real cement plant power system in groups and presented their findings.",
+      "A 5-day corporate training on Power System Protection & Coordination for a cement company, in October 2026, covering load flow, short-circuit, protection and coordination, and arc flash using ETAP. Participants worked on a real cement plant power system in groups and presented their findings.",
     stats: [
-      { label: "Duration", value: "4 days" },
+      { label: "Duration", value: "5 days" },
       { label: "Topics covered", value: "4" },
       { label: "Tool", value: "ETAP" },
     ],
@@ -212,15 +217,23 @@ export const projects: Project[] = [
   },
 ];
 
+export interface TeamExperience {
+  role: string;
+  company: string;
+  period: string;
+}
+
 export interface TeamMember {
   name: string;
   role: string;
   bio: string;
+  about: string;
   education: string;
   location: string;
   photo: string;
   profileUrl: string;
   expertise: string[];
+  experience: TeamExperience[];
 }
 
 // Only ONE team member is verified on the JP Facebook Page. Do not add others.
@@ -228,17 +241,41 @@ export const teamMembers: TeamMember[] = [
   {
     name: "Jesse Ekwe",
     role: "Director, JP Smart Solutions Ltd",
-    bio: "Specialist in Power System Design, Analysis, and Protection.",
+    bio: "Specialist in Power System Design, Analysis, Optimization, and Protection.",
+    about:
+      "I am an Electrical Engineer and researcher in power system design, analysis, and protection with four years of experience. I have a unique ability to combine technical knowledge with hands-on practical skills to provide efficient solutions to electrical engineering challenges. My research area of interest includes: power system analysis, protection, and control, as well as embedded systems, PLC/SCADA, and energy management. I am a member of the Nigeria Society of Engineers (NSE), the Institute of Electrical and Electronics Engineers (IEEE), and the Council for the Regulation of Engineering in Nigeria (COREN).",
     education: "Rivers State University",
     location: "Port Harcourt, Rivers State",
     photo: img("team-jesse-ekwe.jpg"),
-    profileUrl: "https://facebook.com/profile.php?id=100009400480286",
+    profileUrl: "https://www.linkedin.com/in/jesse-ekwe",
     expertise: [
       "Power System Design",
       "Power System Analysis",
       "Power System Protection",
       "Trainings and Certifications",
       "Project Management",
+    ],
+    experience: [
+      {
+        role: "Director",
+        company: "JP Smart Solutions Ltd",
+        period: "Jun 2025 – Present",
+      },
+      {
+        role: "Field Services Engineer",
+        company: "SAVOK Engineering and Technical Services Ltd",
+        period: "May – Jul 2025",
+      },
+      {
+        role: "Electrical and Instrumentation Technician",
+        company: "Lafarge Africa Plc",
+        period: "Jul 2024 – May 2025",
+      },
+      {
+        role: "Graduate Student Researcher",
+        company: "Rivers State University",
+        period: "Jan 2023 – Dec 2024",
+      },
     ],
   },
 ];
