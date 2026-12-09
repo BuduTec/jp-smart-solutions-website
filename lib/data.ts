@@ -2,7 +2,11 @@ export const site = {
   name: "JP Smart Solutions Ltd",
   domain: "https://jpsmartsolutions.com",
   academy: "https://academy.jpsmartsolutions.com",
-  logo: "https://wloxgtyqwktyksgqiitu.supabase.co/storage/v1/object/public/site-assets/jp-logo.png",
+  logo: "https://wloxgtyqwktyksgqiitu.supabase.co/storage/v1/object/public/site-assets/jp-logo-transparent.png",
+  logoDark: "https://wloxgtyqwktyksgqiitu.supabase.co/storage/v1/object/public/site-assets/jp-logo-dark.png",
+  // Open Graph keeps the original opaque logo: a transparent PNG renders
+  // unpredictably on unknown social-card backgrounds.
+  logoOg: "https://wloxgtyqwktyksgqiitu.supabase.co/storage/v1/object/public/site-assets/jp-logo.png",
   favicon: "https://wloxgtyqwktyksgqiitu.supabase.co/storage/v1/object/public/site-assets/jp-favicon.png",
   knowledgeHub: "https://blog.jpsmartsolutions.com",
   blog: "https://blog.jpsmartsolutions.com",

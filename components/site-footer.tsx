@@ -6,9 +6,7 @@ export function SiteFooter() {
     <footer className="bg-jpdark text-white">
       <div className="container-jp grid gap-10 py-14 md:grid-cols-4">
         <div className="md:col-span-2">
-          <div className="inline-flex rounded-xl bg-white px-3 py-2">
-            <img src={site.logo} alt="JP Smart Solutions Ltd" className="h-10 w-auto" />
-          </div>
+          <img src={site.logoDark} alt="JP Smart Solutions Ltd" className="h-10 w-auto" />
           <p className="mt-4 max-w-xl text-sm leading-7 text-slate-300">Power system design, analysis, protection, engineering project development, procurement, technical services and practical engineering training.</p>
         </div>
         <div>
