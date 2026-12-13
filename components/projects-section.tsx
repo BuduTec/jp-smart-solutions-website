@@ -5,8 +5,6 @@ import {
   ArrowRight,
   CalendarDays,
   CheckCircle2,
-  ExternalLink,
-  Facebook,
   X,
 } from "lucide-react";
 import { projectCategories, projects, type Project } from "../lib/projects";
@@ -34,7 +32,6 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
   }, [onClose]);
 
   const activeStudy = hasStudies ? project.studies![studyIdx] : null;
-  const postUrl = activeStudy ? activeStudy.postUrl : project.postUrl;
 
   return (
     <div
@@ -146,13 +143,8 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
           )}
 
           <div className="mt-8 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-6">
-            <a
-              href={postUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn btn-primary text-sm"
-            >
-              <Facebook size={16} /> See the original Facebook post <ExternalLink size={14} />
+            <a href={project.blogUrl} className="btn btn-primary text-sm">
+              Read the full post on our blog <ArrowRight size={15} />
             </a>
             <button onClick={onClose} className="btn btn-outline text-sm">
               Close
@@ -227,9 +219,9 @@ export function ProjectsSection() {
             Real engineering work, documented on the ground.
           </h2>
           <p className="mt-3 text-slate-600">
-            Power system studies, solar design, conference papers and hands-on training — each
+            Power system studies, solar design, conference papers and hands-on training. Each
             project below is drawn from JP Smart Solutions Ltd&apos;s own published work. Tap any
-            project to see the numbers, the findings and the original post.
+            project to see the numbers and the findings.
           </p>
         </div>
 
@@ -267,8 +259,7 @@ export function ProjectsSection() {
         )}
 
         <p className="mt-8 text-xs leading-5 text-jpmuted">
-          Project details and images are taken from JP Smart Solutions Ltd&apos;s Facebook Page
-          posts. Client names are not shown where the original posts do not name them.
+          Client names are not shown where they have not been published by JP Smart Solutions Ltd.
         </p>
       </div>
 

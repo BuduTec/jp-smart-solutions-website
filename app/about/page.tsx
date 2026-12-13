@@ -3,7 +3,6 @@ export const metadata = {
   description:
     "About JP Smart Solutions Ltd, an indigenous engineering company focused on power systems, electrical/instrumentation engineering, procurement and training.",
 };
-import { TeamSection } from "../../components/team-section";
 import { site } from "../../lib/data";
 
 export default function About() {
@@ -75,7 +74,6 @@ export default function About() {
           </div>
         </div>
       </section>
-      <TeamSection />
     </main>
   );
 }

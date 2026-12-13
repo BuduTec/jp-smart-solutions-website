@@ -3,8 +3,8 @@
  *
  * The Academy (LMS) is the source of truth for courses. This module reads
  * the catalogue straight from the Academy's Supabase project with the
- * public anon key — no course names, prices or durations are hardcoded
- * here. When JP changes a course in the Academy admin (name, price,
+ * public anon key, no course names, prices or durations are hardcoded
+ * here. When JP Smart Solutions Ltd changes a course in the Academy admin (name, price,
  * status, image), the main website picks it up within the revalidation
  * window, with no code change and no redeploy.
  *
@@ -12,7 +12,7 @@
  * never the service role key. The Supabase RLS policy
  * `courses_public_catalogue` allows anon SELECT only where
  * status IN ('published', 'coming_soon'), and this query selects only
- * the catalogue fields listed below — nothing sensitive is exposed.
+ * the catalogue fields listed below, nothing sensitive is exposed.
  */
 
 export interface AcademyCourse {
@@ -80,7 +80,7 @@ async function fetchCatalogue(): Promise<AcademyCourse[]> {
       },
       // Revalidate the catalogue every 60 seconds, so an Academy change
       // (price, name, status, image) shows on the main site shortly
-      // after JP saves it — no redeploy needed.
+      // after JP Smart Solutions Ltd saves it, no redeploy needed.
       next: { revalidate: 60 },
     });
     if (!res.ok) return [];
