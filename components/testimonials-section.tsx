@@ -115,14 +115,6 @@ function AchievementCard({ achievement }: { achievement: TestimonialAchievement 
       </div>
       <h3 className="mt-4 text-base font-black leading-snug">{achievement.label}</h3>
       <p className="mt-2 text-sm leading-6 text-jpmuted">{achievement.detail}</p>
-      <a
-        href={achievement.postUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-jpblue"
-      >
-        See the Facebook post <ExternalLink size={14} />
-      </a>
     </article>
   );
 }
@@ -177,12 +169,12 @@ export function TestimonialsSection({ onTestimonialsPage = false }: { onTestimon
         <div className="max-w-3xl">
           <div className="eyebrow">Testimonials</div>
           <h2 className="mt-3 text-3xl font-black md:text-4xl">
-            Your experience with JP belongs here.
+            Your experience with JP Smart Solutions Ltd belongs here.
           </h2>
           <p className="mt-3 text-slate-600">
             JP Smart Solutions Ltd is collecting reviews from training participants and clients.
-            No reviews have been published yet — when the first real ones arrive, they will
-            appear here. If you have worked with JP, share your experience.
+            No reviews have been published yet. When the first real ones arrive, they will
+            appear here. If you have worked with JP Smart Solutions Ltd, share your experience.
           </p>
         </div>
 
@@ -250,15 +242,14 @@ export function TestimonialsSection({ onTestimonialsPage = false }: { onTestimon
 
           <p className="mt-4 text-xs leading-5 text-jpmuted">
             Use the arrow keys to move between slides. These cards are open spaces for real
-            reviews — nothing here was written by a client.
+            reviews: nothing here was written by a client.
           </p>
         </div>
 
         <div className="mt-14">
-          <h3 className="text-xl font-black">Why engineers trust JP</h3>
+          <h3 className="text-xl font-black">Why engineers trust JP Smart Solutions Ltd</h3>
           <p className="mt-2 text-sm leading-6 text-jpmuted">
-            Achievements from JP&apos;s published work — not reviews. Each one links to the
-            original Facebook post.
+            Achievements from JP Smart Solutions Ltd&apos;s published work, not reviews.
           </p>
           <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {achievements.map((a) => (
@@ -269,10 +260,10 @@ export function TestimonialsSection({ onTestimonialsPage = false }: { onTestimon
 
         <div className="mt-14 rounded-3xl bg-jpdark p-8 text-white md:p-10">
           <h3 className="text-2xl font-black">
-            JP is collecting reviews from training participants and clients — yours could be here.
+            JP Smart Solutions Ltd is collecting reviews from training participants and clients. Yours could be here.
           </h3>
           <p className="mt-3 max-w-2xl leading-7 text-slate-300">
-            Finished a training, worked on a study, or met JP at a conference? Tell other
+            Finished a training, worked on a study, or met JP Smart Solutions Ltd at a conference? Tell other
             engineers what the experience was like.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
@@ -285,7 +276,7 @@ export function TestimonialsSection({ onTestimonialsPage = false }: { onTestimon
               <Facebook size={17} /> Share your experience
             </a>
             <Link href="/contact" className="btn border border-white/30 bg-white/10 text-white">
-              Contact JP <ArrowRight size={17} />
+              Contact JP Smart Solutions Ltd <ArrowRight size={17} />
             </Link>
           </div>
         </div>

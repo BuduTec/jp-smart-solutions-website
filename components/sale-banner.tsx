@@ -21,7 +21,7 @@ export function SaleBanner({
             <span className="text-jpblue">December Sale</span>
           </h2>
           <p className="mt-2 max-w-2xl text-base leading-7 text-slate-700">
-            {sale.offer} That is 50% off every course below — full price
+            {sale.offer} That is 50% off every course below, full price
             crossed out, sale price in green.
           </p>
         </div>

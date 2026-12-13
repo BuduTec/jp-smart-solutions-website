@@ -12,8 +12,8 @@ export default function Resources() {
             Technical content designed to earn attention before asking for the sale.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-jpmuted">
-            Our engineering articles live on the JP Smart Solutions Knowledge
-            Hub — power-system engineering, ETAP, protection, instrumentation
+            Our engineering articles live on the JP Smart Solutions Ltd Knowledge
+            Hub: power-system engineering, ETAP, protection, instrumentation
             and technical training, written for engineers who do the work.
           </p>
           <div className="mt-8">
@@ -28,10 +28,10 @@ export default function Resources() {
           <h2 className="text-2xl font-black">What the Knowledge Hub covers</h2>
           <div className="mt-6 grid gap-4 md:grid-cols-2">
             {[
-              "Load flow analysis — why a power-system model is only as useful as the assumptions behind it.",
-              "Power system protection — relay coordination, protection zones and practical settings.",
-              "ETAP training — what engineers should actually learn before relying on ETAP study results.",
-              "Solar PV design — the engineering decisions behind sizing, inverter selection and system modelling.",
+              "Load flow analysis: why a power-system model is only as useful as the assumptions behind it.",
+              "Power system protection: relay coordination, protection zones and practical settings.",
+              "ETAP training: what engineers should actually learn before relying on ETAP study results.",
+              "Solar PV design: the engineering decisions behind sizing, inverter selection and system modelling.",
             ].map((item) => (
               <div className="card p-6" key={item}>
                 {item}

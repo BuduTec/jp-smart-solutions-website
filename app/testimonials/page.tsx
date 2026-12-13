@@ -7,20 +7,20 @@ import { site } from "../../lib/data";
 export const metadata: Metadata = {
   title: "Testimonials | JP Smart Solutions Ltd",
   description:
-    "Reviews from training participants and clients of JP Smart Solutions Ltd. JP is collecting reviews — if you have worked with JP, share your experience.",
+    "Reviews from training participants and clients of JP Smart Solutions Ltd. JP Smart Solutions Ltd is collecting reviews. If you have worked with JP Smart Solutions Ltd, share your experience.",
   alternates: { canonical: "https://jpsmartsolutions.com/testimonials" },
 };
 
 const steps = [
   {
     icon: PenLine,
-    title: "1. Work with JP",
-    text: "Join a training, commission a power system study, or meet JP at a conference.",
+    title: "1. Work with JP Smart Solutions Ltd",
+    text: "Join a training, commission a power system study, or meet JP Smart Solutions Ltd at a conference.",
   },
   {
     icon: Facebook,
     title: "2. Share your experience",
-    text: "Tell JP on Facebook or by email what the work changed for you.",
+    text: "Tell JP Smart Solutions Ltd on Facebook or by email what the work changed for you.",
   },
   {
     icon: Mail,
@@ -36,12 +36,12 @@ export default function TestimonialsPage() {
         <div className="container-jp max-w-4xl">
           <div className="eyebrow">Testimonials</div>
           <h1 className="mt-3 text-4xl font-black md:text-5xl">
-            Your experience with JP belongs here.
+            Your experience with JP Smart Solutions Ltd belongs here.
           </h1>
           <p className="mt-6 text-lg leading-8 text-jpmuted">
             JP Smart Solutions Ltd is collecting reviews from training participants and clients.
             No reviews have been published yet. The cards below are open spaces for real
-            reviews — nothing there was written by a client. When the first real reviews
+            reviews: nothing there was written by a client. When the first real reviews
             arrive, they will appear here.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
@@ -54,7 +54,7 @@ export default function TestimonialsPage() {
               <Facebook size={16} /> Share your experience <ArrowRight size={15} />
             </a>
             <Link href="/contact" className="btn btn-outline text-sm">
-              Contact JP
+              Contact JP Smart Solutions Ltd
             </Link>
           </div>
         </div>

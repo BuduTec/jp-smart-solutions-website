@@ -10,7 +10,7 @@ import { whatsappMessage } from "../lib/data";
 export function CourseCard({ course }: { course: AcademyCourse }) {
   return (
     <article className="card overflow-hidden">
-      <img src={courseImage(course)} alt={`${course.title} - JP Smart Solutions engineering training`} className="h-48 w-full object-cover" />
+      <img src={courseImage(course)} alt={`${course.title} - JP Smart Solutions Ltd engineering training`} className="h-48 w-full object-cover" />
       <div className="p-5">
         {course.category && (
           <div className="text-xs font-bold uppercase tracking-wider text-jpblue">{course.category}</div>

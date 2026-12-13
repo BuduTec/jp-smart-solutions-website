@@ -5,7 +5,6 @@ import { getAcademyCourses } from "../lib/academy";
 import { CourseCard } from "../components/course-card";
 import { SaleBanner } from "../components/sale-banner";
 import { ProjectsSection } from "../components/projects-section";
-import { TeamSection } from "../components/team-section";
 import { TestimonialsSection } from "../components/testimonials-section";
 
 export default async function Home() {
@@ -72,13 +71,11 @@ export default async function Home() {
               <div><div className="eyebrow">Engineering Academy</div><h2 className="mt-3 text-3xl font-black md:text-4xl">Learn the engineering skills employers actually use.</h2><p className="mt-3 max-w-2xl text-slate-600">Online training in ETAP, power systems, protection and solar PV design, built around practical engineering applications.</p></div>
               <Link href="/academy" className="btn btn-dark">View all trainings</Link>
             </div>
-            <div className="grid-auto mt-10">{featured.length > 0 ? featured.map(c => <CourseCard key={c.slug} course={c}/>) : <p className="text-sm leading-7 text-slate-600">Courses are being prepared — new trainings appear here automatically as soon as they are added in the Academy.</p>}</div>
+            <div className="grid-auto mt-10">{featured.length > 0 ? featured.map(c => <CourseCard key={c.slug} course={c}/>) : <p className="text-sm leading-7 text-slate-600">Courses are being prepared, new trainings appear here automatically as soon as they are added in the Academy.</p>}</div>
           </div>
         </section>
 
         <ProjectsSection />
-
-        <TeamSection />
 
         <TestimonialsSection />
 
