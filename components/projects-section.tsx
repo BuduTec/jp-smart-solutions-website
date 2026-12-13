@@ -143,6 +143,9 @@ function ProjectModal({ project, onClose }: { project: Project; onClose: () => v
           )}
 
           <div className="mt-8 flex flex-wrap items-center gap-3 border-t border-slate-100 pt-6">
+            <a href={project.blogUrl} className="btn btn-primary text-sm">
+              Read the full post on our blog <ArrowRight size={15} />
+            </a>
             <button onClick={onClose} className="btn btn-outline text-sm">
               Close
             </button>

@@ -49,6 +49,7 @@ export interface Project {
   stats: ProjectStat[];
   images: string[];
   studies?: ProjectStudy[];
+  blogUrl: string;
 }
 
 function img(name: string) {
@@ -58,6 +59,7 @@ function img(name: string) {
 export const projects: Project[] = [
   {
     slug: "cement-plant-power-system-assessment",
+    blogUrl: "https://blog.jpsmartsolutions.com/blog/cement-plant-power-system-assessment",
     title: "Cement Plant Power System Assessment",
     category: "Power System Studies",
     dateLabel: "Aug – Sep 2026",
@@ -133,6 +135,7 @@ export const projects: Project[] = [
   },
   {
     slug: "solar-pv-system-design-simulation",
+    blogUrl: "https://blog.jpsmartsolutions.com/blog/solar-pv-system-design-simulation",
     title: "Solar PV System Design & Simulation",
     category: "Solar & Design",
     dateLabel: "1 Aug 2026",
@@ -150,6 +153,7 @@ export const projects: Project[] = [
   },
   {
     slug: "icept-2026-conference",
+    blogUrl: "https://blog.jpsmartsolutions.com/blog/icept-2026-nieee-training",
     title: "ICEPT 2026 Conference",
     category: "Conference",
     dateLabel: "14–16 Oct 2026 · Port Harcourt",
@@ -166,6 +170,7 @@ export const projects: Project[] = [
   },
   {
     slug: "corporate-training-protection-coordination",
+    blogUrl: "https://blog.jpsmartsolutions.com/blog/corporate-training-protection-coordination",
     title: "Corporate Training: Power System Protection & Coordination",
     category: "Training",
     dateLabel: "October 2026",
@@ -182,6 +187,7 @@ export const projects: Project[] = [
   },
   {
     slug: "power-system-optimization-training",
+    blogUrl: "https://blog.jpsmartsolutions.com/blog/power-system-optimization-training",
     title: "Power System Optimization Training",
     category: "Training",
     dateLabel: "Completed 23 Sep 2026",

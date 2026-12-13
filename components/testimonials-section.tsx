@@ -115,6 +115,7 @@ function AchievementCard({ achievement }: { achievement: TestimonialAchievement 
       </div>
       <h3 className="mt-4 text-base font-black leading-snug">{achievement.label}</h3>
       <p className="mt-2 text-sm leading-6 text-jpmuted">{achievement.detail}</p>
+      <a href={achievement.blogUrl} className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-jpblue">Read the full post on our blog <ArrowRight size={15} /></a>
     </article>
   );
 }
@@ -249,7 +250,7 @@ export function TestimonialsSection({ onTestimonialsPage = false }: { onTestimon
         <div className="mt-14">
           <h3 className="text-xl font-black">Why engineers trust JP Smart Solutions Ltd</h3>
           <p className="mt-2 text-sm leading-6 text-jpmuted">
-            Achievements from JP Smart Solutions Ltd&apos;s published work, not reviews.
+            Achievements from JP Smart Solutions Ltd&apos;s published work, not reviews. Each one links to the full post on our blog.
           </p>
           <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {achievements.map((a) => (

@@ -67,6 +67,7 @@ export interface TestimonialAchievement {
   label: string;
   detail: string;
   icon: "award" | "training" | "solar";
+  blogUrl: string;
 }
 
 export const achievements: TestimonialAchievement[] = [
@@ -75,6 +76,7 @@ export const achievements: TestimonialAchievement[] = [
     label: "Training for NIEEE student & graduate members at ICEPT 2026",
     detail:
       "JP Smart Solutions Ltd delivered a 5-day training for student and graduate members of the Nigerian Institute of Electrical and Electronic Engineers (NIEEE) at ICEPT 2026, Port Harcourt, 14–16 Oct 2026.",
+    blogUrl: "https://blog.jpsmartsolutions.com/blog/icept-2026-nieee-training",
     icon: "training",
   },
   {
@@ -82,6 +84,7 @@ export const achievements: TestimonialAchievement[] = [
     label: "Advanced Training on Power System Protection completed",
     detail:
       "Completed 9 December 2025, covering protection, coordination, arc flash and more.",
+    blogUrl: "https://blog.jpsmartsolutions.com/blog/advanced-training-power-system-protection",
     icon: "training",
   },
   {
@@ -89,6 +92,7 @@ export const achievements: TestimonialAchievement[] = [
     label: "Advanced Training on Power System Optimization completed",
     detail:
       "Completed 23 September 2026, with participants working on real projects.",
+    blogUrl: "https://blog.jpsmartsolutions.com/blog/power-system-optimization-training",
     icon: "training",
   },
   {
@@ -96,6 +100,7 @@ export const achievements: TestimonialAchievement[] = [
     label: "Solar PV system designed & simulated",
     detail:
       "100 kW array with Jinko Solar 620W modules, two inverters (50 kVA and 30 kVA), battery storage and grid connection, producing 150 MWh a year.",
+    blogUrl: "https://blog.jpsmartsolutions.com/blog/solar-pv-system-design-simulation",
     icon: "solar",
   },
 ];
