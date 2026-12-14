@@ -26,7 +26,9 @@ export function SiteFooter() {
           <div className="mt-4 grid gap-3 text-sm text-slate-300">
             <a href={`tel:${site.phone.replace(/\s/g,"")}`}>{site.phone}</a>
             <a href={`tel:${site.phone2.replace(/\s/g,"")}`}>{site.phone2}</a>
-            <a href={`mailto:${site.email}`}>{site.email}</a>
+            <a className="break-all" href={`mailto:${site.email}`}>{site.email}</a>
+            <a className="break-all" href={`mailto:${site.academyEmail}`}>{site.academyEmail}</a>
+            <a className="break-all" href={`mailto:${site.supportEmail}`}>{site.supportEmail}</a>
             <span>{site.address}</span>
             <span>{site.hours}</span>
             <span>
