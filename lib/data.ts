@@ -16,7 +16,10 @@ export const site = {
   phone: "+234 906 737 4854",
   phone2: "+234 908 270 1033",
   whatsapp: "2349067374854",
-  email: "jpsmartsolutions.ltd@gmail.com",
+  email: "info@jpsmartsolutions.com",
+  academyEmail: "academy@jpsmartsolutions.com",
+  supportEmail: "support@jpsmartsolutions.com",
+  ceoEmail: "jesse.ekwe@jpsmartsolutions.com",
   address: "Rumuruji Street, Rumuodara, Port Harcourt, Rivers State, Nigeria",
   hours: "Monday to Friday, 8:00 AM to 5:00 PM",
   areas: [

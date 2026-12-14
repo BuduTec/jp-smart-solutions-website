@@ -27,6 +27,8 @@ export function SiteFooter() {
             <a href={`tel:${site.phone.replace(/\s/g,"")}`}>{site.phone}</a>
             <a href={`tel:${site.phone2.replace(/\s/g,"")}`}>{site.phone2}</a>
             <a href={`mailto:${site.email}`}>{site.email}</a>
+            <a href={`mailto:${site.academyEmail}`}>{site.academyEmail}</a>
+            <a href={`mailto:${site.supportEmail}`}>{site.supportEmail}</a>
             <span>{site.address}</span>
             <span>{site.hours}</span>
             <span>
